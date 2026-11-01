@@ -65,7 +65,7 @@ Arquitectura       ► Clean Architecture • Domain-Driven Design • Microserv
 > Métricas automatizadas con [WakaTime](https://wakatime.com) y GitHub Actions.
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C557%20hrs%201%20min-blue?style=flat-square)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C562%20hrs%204%20mins-blue?style=flat-square)
 
 ![Lines of code](https://img.shields.io/badge/Desde%20Hola%20Mundo%20he%20escrito-12.16%20million%20Lineas%20de%20c%C3%B3digo-blue?style=flat-square)
 
@@ -85,34 +85,34 @@ Arquitectura       ► Clean Architecture • Domain-Driven Design • Microserv
 
 ```text
 💬 Lenguajes: 
-Markdown                 13 hrs 5 mins       ████████████░░░░░░░░░░░░░   46.96 % 
-Python                   3 hrs 9 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.31 % 
-Other                    2 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.49 % 
-C#                       2 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   07.27 % 
-TypeScript               1 hr 26 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
+Markdown                 12 hrs 52 mins      ████████████░░░░░░░░░░░░░   49.36 % 
+Other                    2 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.04 % 
+C#                       2 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   07.76 % 
+Python                   1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
+TypeScript               1 hr 26 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.52 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 25 hrs 4 mins (89.94%)
+⏱ AI Coding Time: 23 hrs 17 mins (89.26%)
 
-✍️ 42,737 lines written by AI, 170 lines written by hand (99.6% AI-written)
+✍️ 36,053 lines written by AI, 170 lines written by hand (99.53% AI-written)
 
-🔤 10,869,049 Input Tokens, 3,201,848 Output Tokens
+🔤 9,754,090 Input Tokens, 2,924,747 Output Tokens
 
-💵 $340.86 Estimated AI Cost This Week
+💵 $313.39 Estimated AI Cost This Week
 
-🧠 34 AI Sessions, 209 AI Prompts
+🧠 29 AI Sessions, 203 AI Prompts
 
-Opus                     46,089 lines        █████████████████████████   100.00 % 
+Opus                     39,405 lines        █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.6% of written lines came from AI
-📄 Detailed Prompter — average 960 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.47% of changed lines were hand-edited
+🤖 AI-Driven — 99.53% of written lines came from AI
+📄 Detailed Prompter — average 920 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 0.55% of changed lines were hand-edited
 ```
 
 **Programo principalmente en JavaScript** 
@@ -128,7 +128,7 @@ Astro                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 31/10/2026 04:46:53 UTC
+ Last Updated on 01/11/2026 05:09:30 UTC
 <!--END_SECTION:waka-->
 
 ---
