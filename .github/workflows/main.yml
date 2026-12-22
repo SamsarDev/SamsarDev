@@ -1,38 +1,43 @@
-name: Update Readme Dev Stats
+name: Update GitHub activity card
 
+# Replaces the WakaTime stats (sync stopped on 2026-11-01). Regenerates assets/stats-*.svg from the
+# GitHub GraphQL API once a day; banner, metro and figures are static and rebuilt by hand.
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 6 * * *"
 
 permissions:
   contents: write
 
 jobs:
-  update-readme:
-    name: Profile Readme Development Stats
+  stats:
+    name: Build stats SVGs
     runs-on: ubuntu-latest
     steps:
-      - uses: anmol098/waka-readme-stats@v5
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
         with:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          node-version: 22
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # pyftsubset keeps the embedded fonts small (only the glyphs each SVG uses)
+      - name: Install fonttools
+        run: pip install "fonttools[woff]>=4.50,<5"
+
+      - name: Build stats card
+        run: node scripts/build-svgs.mjs --fetch --only=stats
+        env:
+          # Personal token with read:user so private contributions are counted (same secret WakaTime used)
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
-          LOCALE: "es"
-          BADGE_STYLE: "flat-square"
-          COMMIT_MESSAGE: "chore(stats): update wakatime dev metrics"
-          SHOW_UPDATED_DATE: "True"
-          SHOW_LINES_OF_CODE: "True"
-          SHOW_TOTAL_CODE_TIME: "True"
-          SHOW_AI_CODE_TIME: "False"
-          SHOW_AI_CODING: "True"
-          SHOW_PROFILE_VIEWS: "False"
-          SHOW_COMMIT: "False"
-          SHOW_DAYS_OF_WEEK: "False"
-          SHOW_LANGUAGE: "True"
-          SHOW_OS: "False"
-          SHOW_PROJECTS: "False"
-          SHOW_TIMEZONE: "False"
-          SHOW_EDITORS: "False"
-          SHOW_LANGUAGE_PER_REPO: "True"
-          SHOW_SHORT_INFO: "True"
-          SHOW_LOC_CHART: "False"
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-*.svg
+          git diff --cached --quiet || (git commit -m "chore(stats): update github activity card" && git push)

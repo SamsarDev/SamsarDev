@@ -1,0 +1,194 @@
+{
+  "_source": "Copia de samsar-site/src/data (experience.ts y profile.ts). Si cambia el CV, actualiza ambos repos.",
+  "name": "Samuel Sarmientos",
+  "headline": "Technical Lead & Software Architect",
+  "focus": "IA agéntica (MCP, RAG) · .NET · TypeScript · Azure · DevSecOps",
+  "tagline": "Código, cultura y curiosidad",
+  "site": "samsar.fyi",
+  "roles_cycle": [
+    "Technical Lead & Software Architect",
+    "Jefe de Tecnología @ Talkin'Heads",
+    "IA agéntica: LangGraph · MCP · RAG",
+    ".NET · TypeScript · Azure · DevSecOps"
+  ],
+  "areas": [
+    {
+      "id": "ai",
+      "label": "IA & Agentes"
+    },
+    {
+      "id": "backend",
+      "label": "Backend"
+    },
+    {
+      "id": "frontend",
+      "label": "Frontend"
+    },
+    {
+      "id": "cloud",
+      "label": "Cloud & DevOps"
+    },
+    {
+      "id": "leadership",
+      "label": "Liderazgo & Mentoría"
+    }
+  ],
+  "figures": [
+    {
+      "value": "≈10",
+      "unit": "años",
+      "label": "en banca, retail, logística y edtech",
+      "source": "Perfil profesional",
+      "count": 10
+    },
+    {
+      "value": "−75",
+      "unit": "%",
+      "label": "latencia transaccional (20s → 5s)",
+      "source": "Banco Promerica",
+      "count": 75
+    },
+    {
+      "value": "50,000",
+      "unit": "+",
+      "label": "usuarios activos en experiencias 3D",
+      "source": "Progrentis",
+      "count": 50000
+    },
+    {
+      "value": "85",
+      "unit": "%",
+      "label": "reportería manual automatizada",
+      "source": "BAC Credomatic",
+      "count": 85
+    },
+    {
+      "value": "8h→1h",
+      "unit": "",
+      "label": "tiempo de alta en onboarding",
+      "source": "Saúl E. Méndez",
+      "count": null
+    }
+  ],
+  "roles": [
+    {
+      "id": "galich-docencia",
+      "company": "Corporación Galich",
+      "role": "Profesor de Tecnología",
+      "period": "Ene 2017 – Ene 2018",
+      "start": "2017-01",
+      "area": [
+        "leadership"
+      ]
+    },
+    {
+      "id": "agc-centroamerica",
+      "company": "AGC Centroamérica",
+      "role": "Asesor de Tecnología",
+      "period": "Jun 2017 – Ene 2018",
+      "start": "2017-06",
+      "area": [
+        "backend"
+      ]
+    },
+    {
+      "id": "bac-credomatic",
+      "company": "BAC Credomatic",
+      "role": "Analista de Estrategia",
+      "period": "Feb 2018 – Jul 2019",
+      "start": "2018-02",
+      "area": [
+        "backend",
+        "cloud"
+      ]
+    },
+    {
+      "id": "union-sa",
+      "company": "Unión S.A.",
+      "role": ".NET Developer",
+      "period": "Ago 2019 – Ene 2020",
+      "start": "2019-08",
+      "area": [
+        "backend"
+      ]
+    },
+    {
+      "id": "progrentis",
+      "company": "Progrentis (EdTech)",
+      "role": "Semi-Senior Full-Stack Developer",
+      "period": "Feb 2020 – Dic 2021",
+      "start": "2020-02",
+      "area": [
+        "frontend",
+        "backend"
+      ]
+    },
+    {
+      "id": "digital-geko",
+      "company": "Digital Geko",
+      "role": "Socio Industrial (Arquitectura Cloud y Desarrollo de Software)",
+      "period": "Dic 2021 – Abr 2026",
+      "start": "2021-12",
+      "area": [
+        "backend",
+        "cloud",
+        "ai"
+      ]
+    },
+    {
+      "id": "saul-e-mendez",
+      "company": "Saúl E. Méndez",
+      "role": "Senior Full-Stack Developer",
+      "period": "Feb 2023 – Jun 2025",
+      "start": "2023-02",
+      "area": [
+        "frontend",
+        "backend",
+        "cloud",
+        "ai"
+      ]
+    },
+    {
+      "id": "walmart-cam",
+      "company": "Walmart CAM",
+      "role": "DevSecOps Maturity Lead",
+      "period": "Sep 2025 – Abr 2026",
+      "start": "2025-09",
+      "area": [
+        "cloud",
+        "leadership"
+      ]
+    },
+    {
+      "id": "talkin-heads",
+      "company": "Talkin'Heads",
+      "role": "Jefe de Tecnología",
+      "period": "May 2026 – Presente",
+      "start": "2026-05",
+      "area": [
+        "ai",
+        "leadership",
+        "backend",
+        "cloud"
+      ],
+      "current": true
+    }
+  ],
+  "pillars": [
+    {
+      "name": "Samsar|Dev",
+      "focus": "Arquitectura limpia, minimal APIs, TypeScript y patrones resilientes",
+      "href": "https://samsar.fyi/blog/samsar-dev"
+    },
+    {
+      "name": "Samsar|IA",
+      "focus": "Sistemas multi-agente, MCP, RAG híbrido y gobierno de modelos",
+      "href": "https://samsar.fyi/blog/samsar-ia"
+    },
+    {
+      "name": "Samsar|Games",
+      "focus": "Diseño lúdico, dinámicas familiares y pedagogía con código",
+      "href": "https://samsar.fyi/blog/samsar-games"
+    }
+  ]
+}

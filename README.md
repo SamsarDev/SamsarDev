@@ -1,33 +1,51 @@
 <div align="center">
 
-[![Header](https://raw.githubusercontent.com/SamsarDev/SamsarDev/master/assets/github-banner-2560x640.png)](https://samsar.fyi/)
+<a href="https://samsar.fyi/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img alt="Samsar. Código, cultura y curiosidad. Technical Lead & Software Architect." src="assets/banner-dark.svg" width="100%">
+  </picture>
+</a>
 
-# Samuel Sarmientos (Samsar)
-### Technical Lead & Software Architect
+**Samuel Sarmientos** · Technical Lead & Software Architect · Guatemala<br>
 IA agéntica (MCP, RAG) · .NET · TypeScript · Azure · DevSecOps
 
-*Código, cultura y curiosidad.*
-
-[![Sitio Web](https://img.shields.io/badge/Website-samsar.dev-0D9488?style=for-the-badge&logo=astro&logoColor=white)](https://samsar.fyi/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Samuel%20Sarmientos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/samsar-dev)
-[![Blog](https://img.shields.io/badge/Blog-Samsar|Dev%20•%20IA%20•%20Games-1E293B?style=for-the-badge&logo=hashnode&logoColor=white)](https://samsar.fyi/blog/)
+[![samsar.fyi](https://img.shields.io/badge/samsar.fyi-0A0E0C?style=for-the-badge&logo=astro&logoColor=00A86B)](https://samsar.fyi/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0E0C?style=for-the-badge&logo=linkedin&logoColor=19C3B0)](https://linkedin.com/in/samsar-dev)
+[![Blog](https://img.shields.io/badge/Blog-0A0E0C?style=for-the-badge&logo=rss&logoColor=F4A300)](https://samsar.fyi/blog/)
+[![CV](https://img.shields.io/badge/CV-0A0E0C?style=for-the-badge&logo=readdotcv&logoColor=E8E6E1)](https://samsar.fyi/experiencia)
 
 </div>
 
----
-
-## 🏛️ Sobre mí & Filosofía
+## Sobre mí
 
 Technical Lead y arquitecto de software con cerca de 10 años construyendo y modernizando sistemas para banca, retail, logística y edtech. Desde 2023 diseño la integración de IA generativa y agéntica (RAG, MCP, LangGraph) en operaciones de negocio sobre Azure. Hoy soy Jefe de Tecnología en Talkin'Heads.
 
-- 🤖 **Arquitectura de IA Agéntica:** Diseño flujos autónomos gobernados, tool-calling seguro y arquitecturas con **LangGraph** y **Model Context Protocol (MCP)**.
-- 📐 **Fundamentos sobre inmediatez:** Creo que el código limpio, **Clean Architecture**, **DDD** y la resiliencia en producción valen más que las modas pasajeras.
-- 🎓 **Vocación formativa:** Enseño a jóvenes profesionales a entender el *porqué* de cada decisión técnica, combinando ingeniería moderna con pair programming asistido por agentes.
-- 🎮 **Gamificación & Cultura:** Desarrollo experiencias interactivas y exploro la reinterpretación de patrones ancestrales mesoamericanos en interfaces digitales.
+- **Arquitectura de IA agéntica:** flujos autónomos gobernados, tool calling seguro y arquitecturas con **LangGraph** y **Model Context Protocol (MCP)**.
+- **Fundamentos sobre inmediatez:** el código limpio, **Clean Architecture**, **DDD** y la resiliencia en producción valen más que las modas pasajeras.
+- **Vocación formativa:** enseño a jóvenes profesionales a entender el *porqué* de cada decisión técnica.
+- **Gamificación y cultura:** experiencias interactivas y patrones ancestrales mesoamericanos reinterpretados en interfaces digitales.
 
----
+## Trayectoria
 
-## 🚀 Ecosistema de Contenido en [samsar.fyi](https://samsar.fyi/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metro-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/metro-light.svg">
+  <img alt="Mapa de trayectoria: líneas de IA & Agentes, Backend, Frontend, Cloud & DevOps y Liderazgo & Mentoría; cada estación es un rol, de Corporación Galich (2017) a Talkin'Heads (hoy)." src="assets/metro-dark.svg" width="100%">
+</picture>
+
+<sub>Versión interactiva con el detalle de cada rol en <a href="https://samsar.fyi/experiencia">samsar.fyi/experiencia</a>.</sub>
+
+## Impacto
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/figures-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/figures-light.svg">
+  <img alt="Cifras del CV: cerca de 10 años en banca, retail, logística y edtech; −75% de latencia transaccional en Banco Promerica; más de 50,000 usuarios en experiencias 3D en Progrentis; 85% de reportería automatizada en BAC Credomatic; onboarding de 8 h a 1 h en Saúl E. Méndez." src="assets/figures-dark.svg" width="100%">
+</picture>
+
+## Qué escribo en [samsar.fyi](https://samsar.fyi/)
 
 | Pilar | Enfoque | Dónde leer |
 |---|---|---|
@@ -35,116 +53,32 @@ Technical Lead y arquitecto de software con cerca de 10 años construyendo y mod
 | **Samsar \| IA** | Sistemas multi-agente, MCP, RAG híbrido y gobierno de modelos | [Ver artículos](https://samsar.fyi/blog/samsar-ia) |
 | **Samsar \| Games** | Diseño lúdico, dinámicas familiares y pedagogía con código | [Ver artículos](https://samsar.fyi/blog/samsar-games) |
 
----
+## Actividad
 
-## 🛠️ Stack Tecnológico & Especialidades
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+  <img alt="Actividad en GitHub del último año: mapa de contribuciones, racha más larga, repositorios públicos, pull requests y lenguajes." src="assets/stats-dark.svg" width="100%">
+</picture>
+
+<sub>Se actualiza a diario con la API de GitHub (<code>scripts/build-svgs.mjs</code>).</sub>
+
+## Stack
 
 ```text
 IA & Agentes       ► LangGraph • Model Context Protocol (MCP) • Hybrid RAG • Tool Calling • Azure OpenAI
 Backend & Cloud    ► C# / .NET Core • TypeScript • Node.js • Minimal APIs • Apache Kafka • Docker • Azure
-Frontend & UI      ► Vue.js 3 • Astro 6 • Tailwind CSS v4 • Three.js • WCAG AA Accessibility
+Frontend & UI      ► Vue.js 3 • Astro 7 • Tailwind CSS v4 • Three.js • WCAG AA Accessibility
 Arquitectura       ► Clean Architecture • Domain-Driven Design • Microservicios • DevSecOps CI/CD
 ```
 
-<p align="center">
-  <img src="https://img.shields.io/badge/.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Vue.js%203-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue" />
-  <img src="https://img.shields.io/badge/Astro%206-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS%20v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
-  <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
-</p>
+## Conectemos
 
----
-
-## 📊 Métricas de Desarrollo en Tiempo Real
-
-> Métricas automatizadas con [WakaTime](https://wakatime.com) y GitHub Actions.
-
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C562%20hrs%204%20mins-blue?style=flat-square)
-
-![Lines of code](https://img.shields.io/badge/Desde%20Hola%20Mundo%20he%20escrito-12.16%20million%20Lineas%20de%20c%C3%B3digo-blue?style=flat-square)
-
-**🐱 Mis datos de GitHub** 
-
-> 📦 135.0 kB Almacenamiento de GitHub utilizado 
- > 
-> 🏆 961 Contribuciones durante el año 2026
- > 
-> 🚫 No abierto para contratación
- > 
-> 📜 23 Repositorios Públicos 
- > 
-> 🔑 33 Repositorios Privados 
- > 
-📊 **Esta semana me dediqué a** 
-
-```text
-💬 Lenguajes: 
-Markdown                 12 hrs 52 mins      ████████████░░░░░░░░░░░░░   49.36 % 
-Other                    2 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.04 % 
-C#                       2 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   07.76 % 
-Python                   1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
-TypeScript               1 hr 26 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.52 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 23 hrs 17 mins (89.26%)
-
-✍️ 36,053 lines written by AI, 170 lines written by hand (99.53% AI-written)
-
-🔤 9,754,090 Input Tokens, 2,924,747 Output Tokens
-
-💵 $313.39 Estimated AI Cost This Week
-
-🧠 29 AI Sessions, 203 AI Prompts
-
-Opus                     39,405 lines        █████████████████████████   100.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 99.53% of written lines came from AI
-📄 Detailed Prompter — average 920 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 0.55% of changed lines were hand-edited
-```
-
-**Programo principalmente en JavaScript** 
-
-```text
-JavaScript               14 repos            ████████░░░░░░░░░░░░░░░░░   32.56 % 
-C#                       12 repos            ███████░░░░░░░░░░░░░░░░░░   27.91 % 
-Vue                      8 repos             █████░░░░░░░░░░░░░░░░░░░░   18.60 % 
-Python                   2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
-Astro                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
-```
-
-
-
-
- Last Updated on 01/11/2026 05:09:30 UTC
-<!--END_SECTION:waka-->
-
----
-
-## 🤝 Conectemos
-
-¿Quieres charlar sobre arquitectura de software, inteligencia artificial o proyectos formativos?
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/samsar-dev)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamsarDev)
-[![Sitio Web](https://img.shields.io/badge/Web_Oficial-0D9488?style=for-the-badge&logo=firefox&logoColor=white)](https://samsar.fyi/)
-[![Correo](https://img.shields.io/badge/Email-contact%40samsar.fyi-0D9488?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:contact@samsar.fyi)
+¿Quieres charlar sobre arquitectura de software, inteligencia artificial o proyectos formativos? Escríbeme a [contact@samsar.fyi](mailto:contact@samsar.fyi) o por [LinkedIn](https://linkedin.com/in/samsar-dev).
 
 <p align="center">
-  <sub>¡Nunca dejes de rockear!</sub>
+  <sub>Código, cultura y curiosidad · <a href="https://samsar.fyi/">samsar.fyi</a> · ¡Nunca dejes de rockear!</sub>
 </p>
 <p align="center">
-<img src="https://media.giphy.com/media/ZEOAnq3ockGojO0E7n/giphy.gif" width="50">
+<img src="https://media.giphy.com/media/ZEOAnq3ockGojO0E7n/giphy.gif" width="50" alt="">
 </p>
